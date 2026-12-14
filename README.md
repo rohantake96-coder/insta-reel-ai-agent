@@ -67,4 +67,4 @@ jobs:
 - Scheduled GitHub runs can be delayed.
 
 ## License
-MIT
+MIT. See [LICENSE](LICENSE).
